@@ -1,0 +1,4 @@
+com/filesender/FileServer.class
+com/filesender/App.class
+com/filesender/FileClient.class
+com/filesender/FileClient$PeerInfo.class
